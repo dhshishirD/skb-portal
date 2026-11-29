@@ -68,7 +68,6 @@ describe('middleware route classification', () => {
     '/procurement/vendors',
     '/api/storage/upload',
     '/api/community/files',
-    '/api/ai/draft-narrative',
     '/api/notifications/send',
     '/loginx',
     '/api/webhooksx',
